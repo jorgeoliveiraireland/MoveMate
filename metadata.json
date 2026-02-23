@@ -1,0 +1,5 @@
+{
+  "name": "MoveMate",
+  "description": "AI-powered house moving list and volume estimator.",
+  "requestFramePermissions": []
+}
